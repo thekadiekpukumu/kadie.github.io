@@ -1,0 +1,99 @@
+header {
+background: #ffb6d9;
+color: white;
+padding: 60px 20px;
+text-align: center;
+border-bottom: 4px solid #ff9ac8;
+}
+
+header img {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+border: 4px solid white;
+object-fit: cover;
+margin-bottom: 15px;
+}
+
+nav {
+background: white;
+padding: 12px;
+text-align: center;
+border-bottom: 2px solid #ffd3e8;
+}
+
+nav a {
+color: #ff69b4;
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+font-size: 1.1rem;
+}
+
+nav a:hover {
+color: #ff2f92;
+}
+
+main {
+max-width: 900px;
+margin: 40px auto;
+padding: 20px;
+background: white;
+border-radius: 12px;
+border: 2px solid #ffd3e8;
+}
+
+h2 {
+color: #ff69b4;
+font-size: 1.8rem;
+}
+
+/* Section cards for Who I Am, About Me (Donations), Why Support */
+.section-card {
+background: #ffe4f1;
+padding: 20px;
+border-radius: 12px;
+border: 1px solid #ffc7e3;
+margin-bottom: 25px;
+}
+
+/* Donation buttons */
+.donate-button {
+display: block;
+width: 100%;
+background: #ff69b4;
+color: white;
+padding: 12px;
+text-align: center;
+border-radius: 10px;
+font-size: 1.2rem;
+font-weight: bold;
+margin-bottom: 12px;
+text-decoration: none;
+}
+
+.donate-button:hover {
+background: #ff2f92;
+}
+
+/* Photo gallery */
+.gallery {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 10px;
+}
+
+.gallery img {
+width: 100%;
+border-radius: 10px;
+border: 2px solid #ffc7e3;
+}
+
+footer {
+text-align: center;
+padding: 20px;
+background: #ffb6d9;
+color: white;
+margin-top: 40px;
+border-top: 4px solid #ff9ac8;
+}
